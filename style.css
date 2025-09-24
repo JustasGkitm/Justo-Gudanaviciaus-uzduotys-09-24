@@ -1,0 +1,51 @@
+h1{
+    font-family: serif;
+    font-size: 40px;
+    font-weight: bold;
+}
+a{
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 20px;
+    
+}
+p{
+    font-family: sans-serif;
+}
+
+span[data-isbn]{
+    font-family: monospace;
+    font-size: 14px;
+}
+
+ul>li{
+    font-size: 24px;
+    font-weight: bold;
+}
+
+em{
+    font-style: italic;
+}
+
+ol li p{
+    line-height: 1.5;
+    font-family: "Merriweather", serif;
+}
+
+.highlight{
+    background-color: yellow;
+    color: darkred;
+}
+
+#special{
+    font-size: 22px;
+    color: darkgoldenrod;
+}
+
+[data-type = "new"]{
+    color: blueviolet;
+}
+
+a:hover{
+    color: red;
+}
