@@ -1,1 +1,0 @@
-# Justo-Gudanaviciaus-uzduotys-09-24
